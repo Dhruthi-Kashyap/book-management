@@ -35,7 +35,7 @@ Request → Middleware → Validation → Route Handler → File Operations → 
 GET /books → Get all books
 GET /books/:id → Get book by ID
 POST /books → Add a new book
-DELETE /books/:id → Delete book by ID 
+DELETE /books/id → Delete book by ID 
 
 Testing
 Use Postman to send requests to http://localhost:5000
